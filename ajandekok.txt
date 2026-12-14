@@ -1,0 +1,13 @@
+Kod|AjandekNev|Kategoria|Muhely|SulyGramm|GyartasiKoltsegEur|Becsomagolva
+AJ-101|Lego Kastely|Epitojatek|Tobozi-muhely|1450|65|true
+AJ-102|Pluss Jegesmedve|Pluss|Hegyi-muhely|420|18|true
+AJ-103|Fa Vonatkeszlet|Fajatek|Tobozi-muhely|1800|42|false
+AJ-104|Okosora|Elektronika|Fenyves-muhely|210|110|true
+AJ-105|Tarsasjatek|Tarsas|Hegyi-muhely|950|28|true
+AJ-106|Taviranyitos Auto|Elektronika|Fenyves-muhely|1150|55|false
+AJ-107|Babaszeker|Fajatek|Tobozi-muhely|2300|75|true
+AJ-108|Pluss Pingvin|Pluss|Hegyi-muhely|310|15|true
+AJ-109|Vezetek Nelkuli Fulhallgato|Elektronika|Fenyves-muhely|180|85|true
+AJ-110|Sakk Keszlet|Tarsas|Tobozi-muhely|1200|35|false
+AJ-111|Interaktiv Robot|Elektronika|Fenyves-muhely|1650|95|true
+AJ-112|Mezeskalacs Sutoforma|Kreativ|Hegyi-muhely|380|12|true
