@@ -131,4 +131,4 @@ IEnumerable<string> szanraKeszSorok = ajandekok
     .Select(a => $"{a.Kod};{a.AjandekNev};{a.Kategoria};{a.SulyGramm};{a.GyartasiKoltsegEur}");
 
 File.WriteAllLines(celFajl, szanraKeszSorok, Encoding.UTF8);
-Console.WriteLine($"A {celFajl} fájl sikeresen elkészült.");
+Console.WriteLine($"A {celFajl} fájl sikeresen elkészült.");    
